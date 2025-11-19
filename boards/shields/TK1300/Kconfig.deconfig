@@ -1,9 +1,9 @@
 # Copyright (c) 2020 The ZMK Contributors
 #SPDX-Lincense-Identifier: MIT
 
-if SHIELD_TK13
+if SHIELD_TK1300
 
 config ZMK_KEYBOARD_NAME
-     default "TK13"
+     default "TK1300"
 
 endif
